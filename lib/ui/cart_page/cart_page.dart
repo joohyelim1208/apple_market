@@ -1,6 +1,6 @@
 import 'package:apple_market/entity/item.dart';
 import 'package:apple_market/ui/cart_page/cart_empty_page.dart';
-import 'package:apple_market/ui/cart_page/cart_itmes_page.dart';
+import 'package:apple_market/ui/cart_page/cart_items_page.dart';
 import 'package:flutter/material.dart';
 
 class CartPage extends StatefulWidget {
@@ -34,7 +34,7 @@ class _CartPageState extends State<CartPage> {
         ),
         body: widget.cartList.isEmpty
             ? CartEmptyPage()
-            : CartItmesPage(
+            : CartItemsPage(
                 cartList: widget.cartList,
                 onItemDeleted: _onItemDeleted,
               ),

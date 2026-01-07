@@ -5,8 +5,8 @@ import 'package:apple_market/ui/cart_page/widgets/quantity_control_widget.dart';
 import 'package:auto_size_text/auto_size_text.dart';
 import 'package:flutter/material.dart';
 
-class CartItmesPage extends StatefulWidget {
-  const CartItmesPage({
+class CartItemsPage extends StatefulWidget {
+  const CartItemsPage({
     super.key,
     required this.cartList,
     required this.onItemDeleted,
@@ -16,10 +16,10 @@ class CartItmesPage extends StatefulWidget {
   final Function(int) onItemDeleted;
 
   @override
-  State<CartItmesPage> createState() => _CartItmesPageState();
+  State<CartItemsPage> createState() => _CartItemsPageState();
 }
 
-class _CartItmesPageState extends State<CartItmesPage> {
+class _CartItemsPageState extends State<CartItemsPage> {
   int max = 5;
 
   @override
